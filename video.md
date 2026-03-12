@@ -1,0 +1,7 @@
+## YouTube
+
+https://youtu.be/WWFQLCM41m4
+
+## Teams
+
+https://universitelibrebruxelles-my.sharepoint.com/:v:/g/personal/mikael_tom_ulb_be/EVUMBZGzdatNnJCcjDW5omwBM4WDfPuxhKUyR_L0CRSwlw?e=POC8Uc&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D

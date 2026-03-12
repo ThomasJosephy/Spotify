@@ -1,0 +1,31 @@
+image: maven:3.9.5-eclipse-temurin-17
+
+before_script:
+  # Met à jour les paquets et installe les dépendances nécessaires
+  - apt-get update && apt-get install -y wget gnupg ca-certificates
+
+  # Télécharge et ajoute la clé GPG d'Adoptium Temurin correctement
+  - wget -qO - https://packages.adoptium.net/artifactory/api/gpg/key/public | gpg --dearmor > /usr/share/keyrings/adoptium-archive-keyring.gpg
+
+  # Ajoute le dépôt Adoptium pour Java 23
+  - echo "deb [signed-by=/usr/share/keyrings/adoptium-archive-keyring.gpg] https://packages.adoptium.net/artifactory/deb jammy main" | tee /etc/apt/sources.list.d/adoptium.list
+
+  # Met à jour les paquets et installe Java 23
+  - apt-get update && apt-get install -y temurin-23-jdk
+
+  # Définit JAVA_HOME et met à jour le PATH
+  - export JAVA_HOME=/usr/lib/jvm/temurin-23-jdk-amd64
+  - export PATH=$JAVA_HOME/bin:$PATH
+  - java -version
+  - mvn -version
+
+stages:
+  - test
+
+variables:
+  MAVEN_OPTS: "-Dmaven.repo.local=$CI_PROJECT_DIR/.m2/repository"
+
+test:
+  stage: test
+  script:
+    - mvn test
